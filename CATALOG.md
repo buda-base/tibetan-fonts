@@ -759,6 +759,12 @@
 | Unicode Font Families & Typefaces/Monlam Unicode Font Family 3.0/Monlam Uni Sans Serif.ttf | Monlam Uni Sans Serif | Monlam Uni Sans Serif, MonlamUniSansSerif |
 | Unicode Font Families & Typefaces/Monlam Unicode Font Family 3.0/Monlam Uni Tikrang.ttf | Monlam Uni Tikrang | Monlam Uni Tikrang, MonlamUniTikrang |
 | Unicode Font Families & Typefaces/Monlam Unicode Font Family 3.0/Monlam Uni TikTong.ttf | Monlam Uni TikTong | Monlam Uni TikTong, MonlamUniTikTong |
+| Unicode Font Families & Typefaces/Monlam Font Family/Monlam-Bodyig 2024/Monlam-bodyig bold Italic.ttf | Monlam-Bodyig | Monlam-Bodyig Bold Italic, MonlamBodyig-BoldItalic |
+| Unicode Font Families & Typefaces/Monlam Font Family/Monlam-Bodyig 2024/Monlam-bodyig bold.ttf | Monlam-Bodyig | Monlam-Bodyig Bold, MonlamBodyig-Bold |
+| Unicode Font Families & Typefaces/Monlam Font Family/Monlam-Bodyig 2024/Monlam-bodyig Italic.ttf | Monlam-Bodyig | Monlam-Bodyig Italic, MonlamBodyig-Italic |
+| Unicode Font Families & Typefaces/Monlam Font Family/Monlam-Bodyig 2024/Monlam-bodyig Regular.ttf | Monlam-Bodyig | Monlam-Bodyig Regular, MonlamBodyig-Regular |
+| Unicode Font Families & Typefaces/Monlam Font Family/Monlam-Bodyig 2024/Monlam-bodyig Semi Bold Italic.ttf | Monlam-Bodyig,Monlam-Bodyig SemBd | Monlam-Bodyig Semi Bold Italic, MonlamBodyig-SemiBoldItalic |
+| Unicode Font Families & Typefaces/Monlam Font Family/Monlam-Bodyig 2024/Monlam-bodyig Semi Bold.ttf | Monlam-Bodyig,Monlam-Bodyig SemBd | Monlam-Bodyig Semi Bold, MonlamBodyig-SemiBold |
 | Unicode Font Families & Typefaces/Monlam/ML Dutsa.ttf | ML Dutsa | ML Dutsa, MLDutsa, Monlam Sans Serif |
 | Unicode Font Families & Typefaces/Monlam/ML Ouchan 3.ttf | ML Ouchan 3 | ML Ouchan 3, MLOuchan3, Monlam Sans Serif |
 | Unicode Font Families & Typefaces/Monlam/ML Ouchan 4.ttf | ML Ouchan4 | ML Ouchan4, MLOuchan4, Monlam Sans Serif |
@@ -884,6 +890,12 @@
 | Unicode Font Families & Typefaces/Tendar Font Family/Tendar Tsukthung.ttf | Tendar Tsukthung | Tendar Tsukthung, TendarTsukthung |
 | Unicode Font Families & Typefaces/The Script of Zhangzhung/The Script Of Zhangzhung Machen.ttf | The script of Zhangzhung Machen | The script of Zhangzhung Machen, ThescriptofZhangzhungMachen |
 | Unicode Font Families & Typefaces/The Script of Zhangzhung/the_script_of_zhangzhung_smar.ttf | The script of Zhangzhung Smar | The script of Zhangzhung Smar, ThescriptofZhangzhungSmar |
+| Unicode Font Families & Typefaces/THF/Pema/Pema-Bold.ttf | Pema | Pema Bold, Pema-Bold |
+| Unicode Font Families & Typefaces/THF/Pema/Pema-Light.ttf | Pema,Pema Light | Pema Light, Pema-Light |
+| Unicode Font Families & Typefaces/THF/Pema/Pema-Regular.ttf | Pema | Pema Regular, Pema-Regular |
+| Unicode Font Families & Typefaces/THF/Yangtso/Yangtso-Bold.ttf | Yangtso | Yangtso Bold, Yangtso-Bold |
+| Unicode Font Families & Typefaces/THF/Yangtso/Yangtso-Light.ttf | Yangtso,Yangtso Light | Yangtso Light, Yangtso-Light |
+| Unicode Font Families & Typefaces/THF/Yangtso/Yangtso-Regular.ttf | Yangtso | Yangtso Regular, Yangtso-Regular |
 | Unicode Font Families & Typefaces/TibetanMachineUni/tibetanmachineunialpha.ttf | Tibetan Machine Uni | Tibetan Machine Uni, TibetanMachineUni |
 | Unicode Font Families & Typefaces/TibetanMachineUni/TibetanMachineUnicode 1.1.ttf | TibetanMachineUnicode | TibetanMachineUnicode |
 | Unicode Font Families & Typefaces/TibetanMachineUni/tibetanmachineweb.ttf | TibetanMachineWeb | TibetanMachineWeb |
